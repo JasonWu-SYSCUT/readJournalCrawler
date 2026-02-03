@@ -1,0 +1,58 @@
+publisher,Journal name,web_tag,web_link,article_type,ISSN,eISSN,Total Citations,2024 JIF,simply_name
+Nature Portfolio,NATURE,nature,https://www.nature.com/nature/research-articles,Article,0028-0836,1476-4687,"965,275",48.5,NATURE
+Nature Portfolio,Nature Astronomy,natastron,https://www.nature.com/natastron/research-articles,Article,2397-3366,2397-3366,"12,559",14.3,NAT ASTRON
+Nature Portfolio,Nature Biomedical Engineering,natbiomedeng,https://www.nature.com/natbiomedeng/research-articles,Article,2157-846X,2157-846X,"20,416",26.7,NAT BIOMED ENG
+Nature Portfolio,NATURE BIOTECHNOLOGY,nbt,https://www.nature.com/nbt/research-articles,Article,1087-0156,1546-1696,"100,474",41.7,NAT BIOTECHNOL
+Nature Portfolio,Nature Cancer,natcancer,https://www.nature.com/natcancer/research-articles,Article,N/A,2662-1347,"10,654",28.5,NAT CANCER
+Nature Portfolio,Nature Catalysis,natcatal,https://www.nature.com/natcatal/research-articles,Article,2520-1158,2520-1158,"32,070",44.6,NAT CATAL
+Nature Portfolio,NATURE CELL BIOLOGY,ncb,https://www.nature.com/ncb/research-articles,Article,1465-7392,1476-4679,"47,872",19.5,NAT CELL BIOL
+Nature Portfolio,Nature Chemical Biology,nchembio,https://www.nature.com/nchembio/research-articles,Article,1552-4450,1552-4469,"32,994",13.7,NAT CHEM BIOL
+Nature Portfolio,Nature Chemistry,nchem,https://www.nature.com/nchem/research-articles,Article,1755-4330,1755-4349,"48,186",20.7,NAT CHEM
+Nature Portfolio,Nature Climate Change,nclimate,https://www.nature.com/nclimate/research-articles,Article,1758-678X,1758-6798,"53,557",27.1,NAT CLIM CHANGE
+Nature Portfolio,Nature Communications,ncomms,https://www.nature.com/subjects/biological-sciences/ncomms,Article,N/A,2041-1723,"911,428",15.7,NAT COMMUN
+Nature Portfolio,Nature Communications,ncomms,https://www.nature.com/subjects/health-sciences/ncomms,Article,N/A,2041-1723,"911,428",15.7,NAT COMMUN
+Nature Portfolio,Nature Communications,ncomms,https://www.nature.com/subjects/earth-and-environmental-sciences/ncomms,Article,N/A,2041-1723,"911,428",15.7,NAT COMMUN
+Nature Portfolio,Nature Communications,ncomms,https://www.nature.com/subjects/physical-sciences/ncomms,Article,N/A,2041-1723,"911,428",15.7,NAT COMMUN
+Nature Portfolio,Nature Ecology & Evolution,natecolevol,https://www.nature.com/natecolevol/research-articles,Article,2397-334X,2397-334X,"22,484",14.5,NAT ECOL EVOL
+Nature Portfolio,Nature Electronics,natelectron,https://www.nature.com/natelectron/research-articles,Article,2520-1131,2520-1131,"20,582",40.9,NAT ELECTRON
+Nature Portfolio,Nature Energy,nenergy,https://www.nature.com/nenergy/research-articles,Article,2058-7546,2058-7546,"55,904",60.1,NAT ENERGY
+Nature Portfolio,Nature Food,natfood,https://www.nature.com/natfood/research-articles,Article,N/A,2662-1355,"10,263",21.9,NAT FOOD
+Nature Portfolio,NATURE GENETICS,ng,https://www.nature.com/ng/research-articles,Article,1061-4036,1546-1718,"109,385",29,NAT GENET
+Nature Portfolio,Nature Geoscience,ngeo,https://www.nature.com/ngeo/research-articles,Article,1752-0894,1752-0908,"40,597",16.1,NAT GEOSCI
+Nature Portfolio,Nature Human Behaviour,nathumbehav,https://www.nature.com/nathumbehav/research-articles,Article,2397-3374,2397-3374,"17,247",15.9,NAT HUM BEHAV
+Nature Portfolio,NATURE IMMUNOLOGY,ni,https://www.nature.com/ni/research-articles,Article,1529-2908,1529-2916,"56,248",27.6,NAT IMMUNOL
+Nature Portfolio,Nature Machine Intelligence,natmachintell,https://www.nature.com/natmachintell/research-articles,Article,N/A,2522-5839,"15,338",23.9,NAT MACH INTELL
+Nature Portfolio,NATURE MATERIALS,nmat,https://www.nature.com/nmat/research-articles,Article,1476-1122,1476-4660,"115,316",38.5,NAT MATER
+Nature Portfolio,NATURE MEDICINE,nm,https://www.nature.com/nm/research-articles,Article,1078-8956,1546-170X,"133,694",50,NAT MED
+Nature Portfolio,Nature Metabolism,natmetab,https://www.nature.com/natmetab/research-articles,Article,N/A,2522-5812,"13,659",20.8,NAT METAB
+Nature Portfolio,NATURE METHODS,nmeth,https://www.nature.com/nmeth/research-articles,Article,1548-7091,1548-7105,"126,671",32.1,NAT METHODS
+Nature Portfolio,Nature Microbiology,nmicrobiol,https://www.nature.com/nmicrobiol/research-articles,Article,2058-5276,2058-5276,"26,762",19.4,NAT MICROBIOL
+Nature Portfolio,Nature Nanotechnology,nnano,https://www.nature.com/nnano/research-articles,Article,1748-3387,1748-3395,"80,966",35.1,NAT NANOTECHNOL
+Nature Portfolio,NATURE NEUROSCIENCE,neuro,https://www.nature.com/neuro/research-articles,Article,1097-6256,1546-1726,"71,254",20,NAT NEUROSCI
+Nature Portfolio,Nature Photonics,nphoton,https://www.nature.com/nphoton/research-articles,Article,1749-4885,1749-4893,"61,047",32.9,NAT PHOTONICS
+Nature Portfolio,Nature Physics,nphys,https://www.nature.com/nphys/research-articles,Article,1745-2473,1745-2481,"56,613",18.4,NAT PHYS
+Nature Portfolio,Nature Plants,nplants,https://www.nature.com/nplants/research-articles,Article,2055-026X,2055-0278,"18,461",13.6,NAT PLANTS
+Nature Portfolio,Nature Protocols,nprot,https://www.nature.com/nprot/research-articles,Protocol,1754-2189,1750-2799,"56,436",16,NAT PROTOC
+Nature Portfolio,NATURE REVIEWS CANCER,nrc,https://www.nature.com/nrc/reviews-and-analysis,Review Article,1474-175X,1474-1768,"60,054",66.8,NAT REV CANCER
+Nature Portfolio,Nature Reviews Cardiology,nrcardio,https://www.nature.com/nrcardio/reviews-and-analysis,Review Article,1759-5002,1759-5010,"22,153",44.2,NAT REV CARDIOL
+Nature Portfolio,Nature Reviews Chemistry,natrevchem,https://www.nature.com/natrevchem/reviews-and-analysis,Review Article,N/A,2397-3358,"16,326",51.7,NAT REV CHEM
+Nature Portfolio,Nature Reviews Clinical Oncology,nrclinonc,https://www.nature.com/nrclinonc/reviews-and-analysis,Review Article,1759-4774,1759-4782,"33,355",83.2,NAT REV CLIN ONCOL
+Nature Portfolio,NATURE REVIEWS DRUG DISCOVERY,nrd,https://www.nature.com/nrd/reviews-and-analysis,Review Article,1474-1776,1474-1784,"52,833",101.8,NAT REV DRUG DISCOV
+Nature Portfolio,Nature Reviews Endocrinology,nrendo,https://www.nature.com/nrendo/reviews-and-analysis,Review Article,1759-5029,1759-5037,"23,507",42.3,NAT REV ENDOCRINOL
+Nature Portfolio,Nature Reviews Gastroenterology & Hepatology,nrgastro,https://www.nature.com/nrgastro/reviews-and-analysis,Review Article,1759-5045,1759-5053,"30,358",51.6,NAT REV GASTRO HEPAT
+Nature Portfolio,NATURE REVIEWS GENETICS,nrg,https://www.nature.com/nrg/reviews-and-analysis,Review Article,1471-0056,1471-0064,"42,931",52,NAT REV GENET
+Nature Portfolio,NATURE REVIEWS IMMUNOLOGY,nri,https://www.nature.com/nri/reviews-and-analysis,Review Article,1474-1733,1474-1741,"64,754",60.9,NAT REV IMMUNOL
+Nature Portfolio,Nature Reviews Materials,natrevmats,https://www.nature.com/natrevmats/reviews-and-analysis,Review Article,2058-8437,2058-8437,"43,197",87.2,NAT REV MATER
+Nature Portfolio,NATURE REVIEWS MICROBIOLOGY,nrmicro,https://www.nature.com/nrmicro/reviews-and-analysis,Review Article,1740-1526,1740-1534,"61,109",103.3,NAT REV MICROBIOL
+Nature Portfolio,NATURE REVIEWS MOLECULAR CELL BIOLOGY,nrm,https://www.nature.com/nrm/reviews-and-analysis,Review Article,1471-0072,1471-0080,"73,135",90.2,NAT REV MOL CELL BIO
+Nature Portfolio,Nature Reviews Nephrology,nrneph,https://www.nature.com/nrneph/reviews-and-analysis,Review Article,1759-5061,1759-507X,"19,202",39.8,NAT REV NEPHROL
+Nature Portfolio,Nature Reviews Neurology,nrneurol,https://www.nature.com/nrneurol/reviews-and-analysis,Review Article,1759-4758,1759-4766,"22,117",33.1,NAT REV NEUROL
+Nature Portfolio,NATURE REVIEWS NEUROSCIENCE,nrn,https://www.nature.com/nrn/reviews-and-analysis,Review Article,1471-003X,1471-0048,"47,681",26.7,NAT REV NEUROSCI
+Nature Portfolio,Nature Reviews Physics,natrevphys,https://www.nature.com/natrevphys/reviews-and-analysis,Review Article,N/A,2522-5820,"12,208",39.5,NAT REV PHYS
+Nature Portfolio,Nature Reviews Rheumatology,nrrheum,https://www.nature.com/nrrheum/reviews-and-analysis,Review Article,1759-4790,1759-4804,"17,758",32.7,NAT REV RHEUMATOL
+Nature Portfolio,Nature Reviews Urology,nrurol,https://www.nature.com/nrurol/reviews-and-analysis,Review Article,1759-4812,1759-4820,"7,509",14.6,NAT REV UROL
+Nature Portfolio,NATURE STRUCTURAL & MOLECULAR BIOLOGY,nsmb,https://www.nature.com/nsmb/research-articles,Article,1545-9993,1545-9985,"28,276",10.1,NAT STRUCT MOL BIOL
+Nature Portfolio,Nature Sustainability,natsustain,https://www.nature.com/natsustain/research-articles,Article,2398-9629,2398-9629,"24,660",27.1,NAT SUSTAIN
+Nature Portfolio,npj Digital Medicine,npjdigitalmed,https://www.nature.com/npjdigitalmed/research-articles,Article,2398-6352,2398-6352,"14,912",15.1,NPJ DIGIT MED
+Nature Portfolio,npj Flexible Electronics,npjflexelectron,https://www.nature.com/npjflexelectron/research-articles,Article,N/A,2397-4621,"4,555",15.5,NPJ FLEX ELECTRON
+NATURE PUBL GROUP,ACTA PHARMACOLOGICA SINICA,aps,https://www.nature.com/aps/research-articles,Article,1671-4083,1745-7254,"18,180",8.4,ACTA PHARMACOL SIN

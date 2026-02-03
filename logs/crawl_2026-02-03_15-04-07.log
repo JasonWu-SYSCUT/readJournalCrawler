@@ -1,0 +1,22 @@
+2026-02-03 15:04:07 | INFO | ========== 执行开始 2026-02-03 15:04:07 ==========
+2026-02-03 15:04:07 | INFO | 日志文件: D:\SYSU\RenLab\Lab\AutoReader\Cursor_crawler\logs\crawl_2026-02-03_15-04-07.log
+2026-02-03 15:04:07 | INFO | 从 CSV 加载 15 篇未下载文章，开始重试（最多 3 轮）...
+2026-02-03 15:04:07 | INFO | 第 1/3 轮重试，共 15 篇，每次下载前等待 8s...
+2026-02-03 15:04:07 | INFO |     重试成功: The size and shape of Jupiter
+2026-02-03 15:04:19 | INFO |     重试成功: Microtubule depolymerization at kinetochores restricts anaphase spindle elongation
+2026-02-03 15:04:19 | INFO |     重试成功: A comprehensive model for the electric double layer of stepped platinum electrodes
+2026-02-03 15:04:19 | INFO |     重试成功: Improved polygenic risk prediction models for breast cancer subtypes in women of African ancestry
+2026-02-03 15:04:19 | INFO |     重试成功: Early Pleistocene ecosystem turnover in South Siberia linked to abrupt regional cooling
+2026-02-03 15:04:28 | INFO |     重试成功: Assessing personality using zero-shot generative AI scoring of brief open-ended text
+2026-02-03 15:04:39 | INFO |     重试成功: γδ T cell-derived IL-4 initiates CD8+T cell immunity
+2026-02-03 15:04:39 | INFO |     重试成功: Implementation and evaluation of the Y-Check comprehensive adolescent health check-up intervention in Zimbabwe: a pre−post mixed-methods study
+2026-02-03 15:04:39 | INFO |     重试成功: mRNA vaccination overcomes haemozoin-mediated impairment of whole-parasite malaria vaccines in mice
+2026-02-03 15:04:39 | INFO |     重试成功: Super-moiré spin textures in twisted two-dimensional antiferromagnets
+2026-02-03 15:04:48 | INFO |     重试成功: Ultrahigh-resolution nanoimprint patterning of quantum-dot light-emitting diodes via capillary self-assembly
+2026-02-03 15:04:57 | INFO |     重试成功: Observation of dissipationless fractional Chern insulator
+2026-02-03 15:05:06 | INFO |     重试成功: Integrated fluorescence light microscopy-guided cryo-focused ion beam-milling for in situ montage cryo-ET
+2026-02-03 15:05:06 | INFO |     重试成功: Challenges in applying the EU AI act research exemptions to contemporary AI research
+2026-02-03 15:05:15 | INFO |     重试成功: Decoding the ERS–CAF immunoregulatory axis via multimodal AI and its pan-cancer prognostic and therapeutic predictive value
+2026-02-03 15:05:15 | INFO | 所有失败文章已重试成功。
+2026-02-03 15:05:15 | INFO | ========== 执行结束 2026-02-03 15:05:15 ==========
+2026-02-03 15:05:15 | INFO | 总耗时: 67.9 秒

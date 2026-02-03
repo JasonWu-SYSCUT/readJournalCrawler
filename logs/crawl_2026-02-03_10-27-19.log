@@ -1,0 +1,128 @@
+2026-02-03 10:27:19 | INFO | ========== 执行开始 2026-02-03 10:27:19 ==========
+2026-02-03 10:27:19 | INFO | 日志文件: D:\SYSU\RenLab\Lab\AutoReader\Cursor_crawler\logs\crawl_2026-02-03_10-27-19.log
+2026-02-03 10:27:19 | INFO | 开始爬取期刊: NATURE | https://www.nature.com/nature/research-articles
+2026-02-03 10:27:24 | INFO |   发现新文章 2 篇，开始下载 PDF...
+2026-02-03 10:27:32 | INFO |     已下载: A broadly protective antibody targeting gammaherpesvirus gB -> 10.1038_s41586-026-10192-5.pdf
+2026-02-03 10:27:40 | INFO |     已下载: Long-lived remote ion-ion entanglement for scalable quantum repeaters -> 10.1038_s41586-026-10177-4.pdf
+2026-02-03 10:27:40 | INFO | 开始爬取期刊: Nature Astronomy | https://www.nature.com/natastron/research-articles
+2026-02-03 10:27:46 | INFO |   发现新文章 1 篇，开始下载 PDF...
+2026-02-03 10:28:51 | WARNING |     下载失败: The size and shape of Jupiter (https://www.nature.com/articles/s41550-026-02777-x.pdf)
+2026-02-03 10:28:51 | INFO | 开始爬取期刊: Nature Biomedical Engineering | https://www.nature.com/natbiomedeng/research-articles
+2026-02-03 10:28:57 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:28:57 | INFO | 开始爬取期刊: NATURE BIOTECHNOLOGY | https://www.nature.com/nbt/research-articles
+2026-02-03 10:29:01 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:29:01 | INFO | 开始爬取期刊: Nature Cancer | https://www.nature.com/natcancer/research-articles
+2026-02-03 10:29:24 | WARNING | 爬取 Nature Cancer 失败: HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /natcancer/research-articles (Caused by ProxyError('Cannot connect to proxy.', TimeoutError('_ssl.c:989: The handshake operation timed out')))
+2026-02-03 10:29:24 | INFO | 开始爬取期刊: Nature Catalysis | https://www.nature.com/natcatal/research-articles
+2026-02-03 10:29:47 | WARNING | 爬取 Nature Catalysis 失败: HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /natcatal/research-articles (Caused by ProxyError('Cannot connect to proxy.', TimeoutError('_ssl.c:989: The handshake operation timed out')))
+2026-02-03 10:29:47 | INFO | 开始爬取期刊: NATURE CELL BIOLOGY | https://www.nature.com/ncb/research-articles
+2026-02-03 10:29:53 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:29:53 | INFO | 开始爬取期刊: Nature Chemical Biology | https://www.nature.com/nchembio/research-articles
+2026-02-03 10:30:16 | WARNING | 爬取 Nature Chemical Biology 失败: HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /nchembio/research-articles (Caused by ProxyError('Cannot connect to proxy.', TimeoutError('_ssl.c:989: The handshake operation timed out')))
+2026-02-03 10:30:16 | INFO | 开始爬取期刊: Nature Chemistry | https://www.nature.com/nchem/research-articles
+2026-02-03 10:30:39 | WARNING | 爬取 Nature Chemistry 失败: HTTPSConnectionPool(host='idp.nature.com', port=443): Read timed out. (read timeout=20)
+2026-02-03 10:30:39 | INFO | 开始爬取期刊: Nature Climate Change | https://www.nature.com/nclimate/research-articles
+2026-02-03 10:31:01 | WARNING | 爬取 Nature Climate Change 失败: HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /nclimate/research-articles (Caused by ProxyError('Cannot connect to proxy.', TimeoutError('_ssl.c:989: The handshake operation timed out')))
+2026-02-03 10:31:01 | INFO | 开始爬取期刊: Nature Communications | https://www.nature.com/subjects/biological-sciences/ncomms
+2026-02-03 10:31:25 | WARNING | 爬取 Nature Communications 失败: HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: /authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Fsubjects%2Fbiological-sciences%2Fncomms (Caused by ProxyError('Cannot connect to proxy.', TimeoutError('_ssl.c:989: The handshake operation timed out')))
+2026-02-03 10:31:25 | INFO | 开始爬取期刊: Nature Communications | https://www.nature.com/subjects/health-sciences/ncomms
+2026-02-03 10:31:31 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:31:31 | INFO | 开始爬取期刊: Nature Communications | https://www.nature.com/subjects/earth-and-environmental-sciences/ncomms
+2026-02-03 10:31:37 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:31:37 | INFO | 开始爬取期刊: Nature Communications | https://www.nature.com/subjects/physical-sciences/ncomms
+2026-02-03 10:31:49 | WARNING | 爬取 Nature Communications 失败: HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /subjects/physical-sciences/ncomms (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2026-02-03 10:31:49 | INFO | 开始爬取期刊: Nature Ecology & Evolution | https://www.nature.com/natecolevol/research-articles
+2026-02-03 10:31:53 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:31:53 | INFO | 开始爬取期刊: Nature Electronics | https://www.nature.com/natelectron/research-articles
+2026-02-03 10:32:16 | WARNING | 爬取 Nature Electronics 失败: HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: /authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnatelectron%2Fresearch-articles (Caused by ProxyError('Cannot connect to proxy.', TimeoutError('_ssl.c:989: The handshake operation timed out')))
+2026-02-03 10:32:16 | INFO | 开始爬取期刊: Nature Energy | https://www.nature.com/nenergy/research-articles
+2026-02-03 10:32:21 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:32:21 | INFO | 开始爬取期刊: Nature Food | https://www.nature.com/natfood/research-articles
+2026-02-03 10:32:26 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:32:26 | INFO | 开始爬取期刊: NATURE GENETICS | https://www.nature.com/ng/research-articles
+2026-02-03 10:32:32 | INFO |   发现新文章 1 篇，开始下载 PDF...
+2026-02-03 10:32:40 | INFO |     已下载: Improved polygenic risk prediction models for breast cancer subtypes in women of African ancestry -> 10.1038_s41588-026-02501-5.pdf
+2026-02-03 10:32:40 | INFO | 开始爬取期刊: Nature Geoscience | https://www.nature.com/ngeo/research-articles
+2026-02-03 10:32:45 | INFO |   发现新文章 1 篇，开始下载 PDF...
+2026-02-03 10:32:53 | INFO |     已下载: Early Pleistocene ecosystem turnover in South Siberia linked to abrupt regional cooling -> 10.1038_s41561-025-01914-x.pdf
+2026-02-03 10:32:53 | INFO | 开始爬取期刊: Nature Human Behaviour | https://www.nature.com/nathumbehav/research-articles
+2026-02-03 10:33:15 | WARNING | 爬取 Nature Human Behaviour 失败: HTTPSConnectionPool(host='www.nature.com', port=443): Read timed out. (read timeout=20)
+2026-02-03 10:33:15 | INFO | 开始爬取期刊: NATURE IMMUNOLOGY | https://www.nature.com/ni/research-articles
+2026-02-03 10:33:22 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:33:22 | INFO | 开始爬取期刊: Nature Machine Intelligence | https://www.nature.com/natmachintell/research-articles
+2026-02-03 10:33:29 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:33:29 | INFO | 开始爬取期刊: NATURE MATERIALS | https://www.nature.com/nmat/research-articles
+2026-02-03 10:33:38 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:33:38 | INFO | 开始爬取期刊: NATURE MEDICINE | https://www.nature.com/nm/research-articles
+2026-02-03 10:33:45 | INFO |   发现新文章 2 篇，开始下载 PDF...
+2026-02-03 10:34:50 | WARNING |     下载失败: Implementation and evaluation of the Y-Check comprehensive adolescent health check-up intervention in Zimbabwe: a pre−post mixed-methods study (https://www.nature.com/articles/s41591-025-04156-x.pdf)
+2026-02-03 10:34:58 | INFO |     已下载: Time-of-day immunochemotherapy in nonsmall cell lung cancer: a randomized phase 3 trial -> 10.1038_s41591-025-04181-w.pdf
+2026-02-03 10:34:58 | INFO | 开始爬取期刊: Nature Metabolism | https://www.nature.com/natmetab/research-articles
+2026-02-03 10:35:04 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:35:04 | INFO | 开始爬取期刊: NATURE METHODS | https://www.nature.com/nmeth/research-articles
+2026-02-03 10:35:08 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:35:08 | INFO | 开始爬取期刊: Nature Microbiology | https://www.nature.com/nmicrobiol/research-articles
+2026-02-03 10:35:14 | INFO |   发现新文章 1 篇，开始下载 PDF...
+2026-02-03 10:36:20 | WARNING |     下载失败: mRNA vaccination overcomes haemozoin-mediated impairment of whole-parasite malaria vaccines in mice (https://www.nature.com/articles/s41564-026-02263-0.pdf)
+2026-02-03 10:36:20 | INFO | 开始爬取期刊: Nature Nanotechnology | https://www.nature.com/nnano/research-articles
+2026-02-03 10:36:27 | INFO |   发现新文章 1 篇，开始下载 PDF...
+2026-02-03 10:36:38 | INFO |     已下载: Super-moiré spin textures in twisted two-dimensional antiferromagnets -> 10.1038_s41565-025-02103-y.pdf
+2026-02-03 10:36:38 | INFO | 开始爬取期刊: NATURE NEUROSCIENCE | https://www.nature.com/neuro/research-articles
+2026-02-03 10:36:44 | INFO |   发现新文章 1 篇，开始下载 PDF...
+2026-02-03 10:37:08 | INFO |     已下载: Infants have rich visual categories in ventrotemporal cortex at 2 months of age -> 10.1038_s41593-025-02187-8.pdf
+2026-02-03 10:37:08 | INFO | 开始爬取期刊: Nature Photonics | https://www.nature.com/nphoton/research-articles
+2026-02-03 10:37:15 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:37:15 | INFO | 开始爬取期刊: Nature Physics | https://www.nature.com/nphys/research-articles
+2026-02-03 10:37:41 | WARNING | 爬取 Nature Physics 失败: HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: /authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnphys%2Fresearch-articles (Caused by ProxyError('Cannot connect to proxy.', TimeoutError('_ssl.c:989: The handshake operation timed out')))
+2026-02-03 10:37:41 | INFO | 开始爬取期刊: Nature Plants | https://www.nature.com/nplants/research-articles
+2026-02-03 10:37:48 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:37:48 | INFO | 开始爬取期刊: Nature Protocols | https://www.nature.com/nprot/research-articles
+2026-02-03 10:37:54 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:37:54 | INFO | 开始爬取期刊: NATURE REVIEWS CANCER | https://www.nature.com/nrc/reviews-and-analysis
+2026-02-03 10:38:18 | WARNING | 爬取 NATURE REVIEWS CANCER 失败: HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /nrc/reviews-and-analysis (Caused by ProxyError('Cannot connect to proxy.', TimeoutError('_ssl.c:989: The handshake operation timed out')))
+2026-02-03 10:38:18 | INFO | 开始爬取期刊: Nature Reviews Cardiology | https://www.nature.com/nrcardio/reviews-and-analysis
+2026-02-03 10:38:24 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:38:24 | INFO | 开始爬取期刊: Nature Reviews Chemistry | https://www.nature.com/natrevchem/reviews-and-analysis
+2026-02-03 10:38:31 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:38:31 | INFO | 开始爬取期刊: Nature Reviews Clinical Oncology | https://www.nature.com/nrclinonc/reviews-and-analysis
+2026-02-03 10:38:38 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:38:38 | INFO | 开始爬取期刊: NATURE REVIEWS DRUG DISCOVERY | https://www.nature.com/nrd/reviews-and-analysis
+2026-02-03 10:39:01 | WARNING | 爬取 NATURE REVIEWS DRUG DISCOVERY 失败: HTTPSConnectionPool(host='www.nature.com', port=443): Read timed out. (read timeout=20)
+2026-02-03 10:39:01 | INFO | 开始爬取期刊: Nature Reviews Endocrinology | https://www.nature.com/nrendo/reviews-and-analysis
+2026-02-03 10:39:07 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:39:07 | INFO | 开始爬取期刊: Nature Reviews Gastroenterology & Hepatology | https://www.nature.com/nrgastro/reviews-and-analysis
+2026-02-03 10:39:15 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:39:15 | INFO | 开始爬取期刊: NATURE REVIEWS GENETICS | https://www.nature.com/nrg/reviews-and-analysis
+2026-02-03 10:39:22 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:39:22 | INFO | 开始爬取期刊: NATURE REVIEWS IMMUNOLOGY | https://www.nature.com/nri/reviews-and-analysis
+2026-02-03 10:39:29 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:39:29 | INFO | 开始爬取期刊: Nature Reviews Materials | https://www.nature.com/natrevmats/reviews-and-analysis
+2026-02-03 10:39:36 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:39:36 | INFO | 开始爬取期刊: NATURE REVIEWS MICROBIOLOGY | https://www.nature.com/nrmicro/reviews-and-analysis
+2026-02-03 10:40:02 | WARNING | 爬取 NATURE REVIEWS MICROBIOLOGY 失败: HTTPSConnectionPool(host='idp.nature.com', port=443): Read timed out. (read timeout=20)
+2026-02-03 10:40:02 | INFO | 开始爬取期刊: NATURE REVIEWS MOLECULAR CELL BIOLOGY | https://www.nature.com/nrm/reviews-and-analysis
+2026-02-03 10:40:27 | WARNING | 爬取 NATURE REVIEWS MOLECULAR CELL BIOLOGY 失败: HTTPSConnectionPool(host='idp.nature.com', port=443): Read timed out. (read timeout=20)
+2026-02-03 10:40:27 | INFO | 开始爬取期刊: Nature Reviews Nephrology | https://www.nature.com/nrneph/reviews-and-analysis
+2026-02-03 10:40:33 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:40:33 | INFO | 开始爬取期刊: Nature Reviews Neurology | https://www.nature.com/nrneurol/reviews-and-analysis
+2026-02-03 10:40:56 | WARNING | 爬取 Nature Reviews Neurology 失败: HTTPSConnectionPool(host='idp.nature.com', port=443): Max retries exceeded with url: /authorize?response_type=cookie&client_id=grover&redirect_uri=https%3A%2F%2Fwww.nature.com%2Fnrneurol%2Freviews-and-analysis (Caused by ProxyError('Cannot connect to proxy.', TimeoutError('_ssl.c:989: The handshake operation timed out')))
+2026-02-03 10:40:56 | INFO | 开始爬取期刊: NATURE REVIEWS NEUROSCIENCE | https://www.nature.com/nrn/reviews-and-analysis
+2026-02-03 10:41:03 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:41:03 | INFO | 开始爬取期刊: Nature Reviews Physics | https://www.nature.com/natrevphys/reviews-and-analysis
+2026-02-03 10:41:25 | WARNING | 爬取 Nature Reviews Physics 失败: HTTPSConnectionPool(host='www.nature.com', port=443): Max retries exceeded with url: /natrevphys/reviews-and-analysis (Caused by ProxyError('Cannot connect to proxy.', TimeoutError('_ssl.c:989: The handshake operation timed out')))
+2026-02-03 10:41:25 | INFO | 开始爬取期刊: Nature Reviews Rheumatology | https://www.nature.com/nrrheum/reviews-and-analysis
+2026-02-03 10:41:49 | WARNING | 爬取 Nature Reviews Rheumatology 失败: HTTPSConnectionPool(host='idp.nature.com', port=443): Read timed out. (read timeout=20)
+2026-02-03 10:41:49 | INFO | 开始爬取期刊: Nature Reviews Urology | https://www.nature.com/nrurol/reviews-and-analysis
+2026-02-03 10:41:55 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:41:55 | INFO | 开始爬取期刊: NATURE STRUCTURAL & MOLECULAR BIOLOGY | https://www.nature.com/nsmb/research-articles
+2026-02-03 10:42:01 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:42:01 | INFO | 开始爬取期刊: Nature Sustainability | https://www.nature.com/natsustain/research-articles
+2026-02-03 10:42:05 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:42:05 | INFO | 开始爬取期刊: npj Digital Medicine | https://www.nature.com/npjdigitalmed/research-articles
+2026-02-03 10:42:11 | INFO |   发现新文章 1 篇，开始下载 PDF...
+2026-02-03 10:42:19 | INFO |     已下载: Challenges in applying the EU AI act research exemptions to contemporary AI research -> 10.1038_s41746-025-02263-0.pdf
+2026-02-03 10:42:19 | INFO | 开始爬取期刊: npj Flexible Electronics | https://www.nature.com/npjflexelectron/research-articles
+2026-02-03 10:42:24 | INFO |   无新文章（满足类型且在最近 3 天内）。
+2026-02-03 10:42:24 | INFO | 开始爬取期刊: ACTA PHARMACOLOGICA SINICA | https://www.nature.com/aps/research-articles
+2026-02-03 10:42:45 | INFO | ========== 执行结束 2026-02-03 10:42:45 ==========
+2026-02-03 10:42:45 | INFO | 总耗时: 925.9 秒
